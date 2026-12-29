@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Apolmor — Transdimensional Generative AI</title>
+  <meta name="description" content="Apolmor is a research collection exploring generative models for molecules and other systems whose size can change.">
+  <meta name="theme-color" content="#f8f6ef">
+  <link rel="canonical" href="https://apolmor.github.io/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M6 33L20 7L34 33M12 23H28' stroke='%23096660' stroke-width='4' fill='none'/%3E%3Ccircle cx='20' cy='7' r='6' fill='%23b88436'/%3E%3C/svg%3E">
+  <style>
+    * { box-sizing: border-box }
+    :root { background: #f8f6ef; color: #102f32; font: 16px/1.5 Arial, sans-serif }
+    body { margin: auto; width: min(88%, 1440px); min-height: 100vh; min-height: 100svh;
+      display: grid; grid-template-rows: auto 1fr auto }
+    header, footer, a, .identity { display: flex; align-items: center }
+    header, footer { justify-content: space-between; border-color: #cdd4cb; border-style: solid }
+    header { padding: clamp(20px,3.6vh,42px) 0; border-width: 0 0 1px }
+    .identity { gap: 10px; font: 28px/1 Georgia, serif; letter-spacing: -.05em }
+    a { gap: .55em; font-size: .94rem; color: inherit; text-decoration: none; padding: .55em 0 }
+    a:hover { color: #006e65; text-decoration: underline; text-underline-offset: 5px }
+    a:focus-visible { outline: 2px solid #006e65; outline-offset: 5px }
+    main { display: grid; align-items: center; grid-template-columns: 51% 49%; padding: 3.5vh 0 }
+    .label { font: 600 clamp(.69rem,1vw,.83rem)/1.4 Arial,sans-serif; color: #12635f;
+      text-transform: uppercase; letter-spacing: .17em; margin: 0 }
+    h1 { font: 400 clamp(5rem,10.35vw,10.6rem)/1 Georgia,'Times New Roman',serif;
+      letter-spacing: -.072em; margin: .1em 0 .24em -.045em }
+    .lead { font: 400 clamp(1.6rem,2.65vw,2.75rem)/1.12 Georgia,serif; letter-spacing: -.035em;
+      margin: 0; max-width: 19ch }
+    .note { max-width: 41ch; color: #466060; font-size: clamp(1rem,1.22vw,1.24rem);
+      line-height: 1.6; margin: 1.2em 0 0 }
+    .art { width: 100%; height: auto; display: block }
+    footer { padding: 22px 0; border-width: 1px 0 0; color: #4b615f; font-size: .85rem }
+    footer span[lang] { letter-spacing: .18em }
+    @media(max-width: 760px) {
+      body { width: 87% }
+      main { grid-template-columns: 1fr; padding: 3rem 0 1rem; gap: .65rem }
+      h1 { font-size: clamp(4rem,20.2vw,8rem) }
+      .art { width: min(100%,420px); margin: auto }
+      .lead { font-size: clamp(1.75rem,6.8vw,2.3rem) }
+      footer { padding: 18px 0 }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="identity">
+      <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M6 33 20 7 34 33M12 23H28" stroke="#096660" stroke-width="3.6" fill="none"/>
+        <circle cx="20" cy="7" r="5.5" fill="#b88436"/>
+        <g fill="#096660"><circle cx="6" cy="33" r="4.5"/><circle cx="34" cy="33" r="4.5"/></g>
+      </svg>
+      Apolmor
+    </div>
+    <a href="https://github.com/apolmor">GitHub
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+        <path d="M3 13 13 3M3 3H13V13" stroke="currentColor" fill="none" stroke-width="1.6"/>
+      </svg>
+    </a>
+  </header>
+  <main>
+    <section>
+      <p class="label">Transdimensional generative AI</p>
+      <h1>Apolmor</h1>
+      <p class="lead">Generative modeling beyond fixed dimensions.</p>
+      <p class="note">We study how models can build and reshape molecules, moving atoms and adding or removing them as a structure takes form.</p>
+    </section>
+    <svg class="art" viewBox="0 0 600 570" role="img" aria-label="An abstract molecular structure with teal and gold spheres. Dotted outlines suggest where new atoms could appear.">
+      <defs>
+        <radialGradient id="teal" cx=".32" cy=".24" r=".82">
+          <stop stop-color="#d5f4e8"/><stop offset=".13" stop-color="#83d1bd"/>
+          <stop offset=".42" stop-color="#269588"/><stop offset=".76" stop-color="#075854"/>
+          <stop offset=".93" stop-color="#073e42"/><stop offset="1" stop-color="#38746d"/>
+        </radialGradient>
+        <radialGradient id="gold" cx=".31" cy=".22" r=".84">
+          <stop stop-color="#fffbe2"/><stop offset=".18" stop-color="#ffe6a5"/>
+          <stop offset=".5" stop-color="#dfab51"/><stop offset=".87" stop-color="#a26320"/>
+          <stop offset="1" stop-color="#c99b5e"/>
+        </radialGradient>
+        <linearGradient id="bond" x2=".3" y2="1">
+          <stop stop-color="#629994"/><stop offset=".55" stop-color="#97bfaf"/><stop offset="1" stop-color="#28665f"/>
+        </linearGradient>
+        <radialGradient id="shadow">
+          <stop stop-color="#2e5652" stop-opacity=".16"/><stop offset="1" stop-color="#2e5652" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <ellipse cx="302" cy="498" rx="215" ry="30" fill="url(#shadow)"/>
+      <g fill="none" stroke="#84a9a0" stroke-width="1.1">
+        <circle cx="300" cy="272" r="224" opacity=".52"/>
+        <circle cx="300" cy="272" r="204" stroke-dasharray="1 7"/>
+        <ellipse cx="300" cy="272" rx="301" ry="119" transform="rotate(-32 300 272)" opacity=".8"/>
+      </g>
+      <g fill="#b88436">
+        <circle cx="300" cy="48" r="4"/><circle cx="76" cy="272" r="4"/><circle cx="524" cy="272" r="4"/>
+      </g>
+      <g stroke="#167b70" stroke-width="2" stroke-dasharray="5 6" fill="none">
+        <path d="M107 169 173 255M416 318 500 379"/>
+        <circle cx="90" cy="146" r="28"/><circle cx="523" cy="396" r="28"/>
+      </g>
+      <g fill="none" stroke="url(#bond)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M173 255 244 153 366 183 416 318 326 405 210 373Z"/>
+        <path d="M366 183 464 128M210 373 121 432M416 318 302 271 173 255"/>
+      </g>
+      <g fill="url(#teal)">
+        <circle cx="244" cy="153" r="35"/><circle cx="366" cy="183" r="42"/>
+        <circle cx="326" cy="405" r="33"/><circle cx="210" cy="373" r="44"/>
+        <circle cx="416" cy="318" r="49"/><circle cx="173" cy="255" r="48"/>
+      </g>
+      <g fill="url(#gold)">
+        <circle cx="464" cy="128" r="25"/><circle cx="121" cy="432" r="24"/>
+        <circle cx="302" cy="271" r="55"/>
+      </g>
+    </svg>
+  </main>
+  <footer><span>© 2026 Apolmor</span><span lang="ko">아폴모르</span></footer>
+</body>
+</html>
